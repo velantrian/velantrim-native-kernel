@@ -8,8 +8,8 @@
     "runtime_changed": false
   },
   "counts": {
-    "russian_documents": 43,
-    "validated_by_config": 43,
+    "russian_documents": 44,
+    "validated_by_config": 44,
     "explicitly_unvalidated": 0
   },
   "validated": [
@@ -202,6 +202,11 @@
       "path": "docs/research/RESIDUAL_A10_VALIDATION_PLAN.ru.md",
       "config": "tools/docs/bilingual-pairs-v1.json",
       "pair_id": "coverage-docs-research-residual-a10-validation-plan"
+    },
+    {
+      "path": "docs/research/REPRODUCIBLE_INVARIANTS_CANDIDATES_2026_12_21.ru.md",
+      "config": "tools/docs/bilingual-pairs-v1.json",
+      "pair_id": "coverage-docs-research-reproducible-invariants-candidates-2026-12-21"
     },
     {
       "path": "docs/reviews/IAR-1_LATE_REVIEW_FOLLOWUP.ru.md",
