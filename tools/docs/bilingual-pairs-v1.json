@@ -478,6 +478,17 @@
       "russian_literals": [],
       "compare_heading_levels": true,
       "require_single_h1": true
+    },
+    {
+      "pair_id": "coverage-docs-research-reproducible-invariants-candidates-2026-12-21",
+      "english": "docs/research/REPRODUCIBLE_INVARIANTS_CANDIDATES_2026_12_21.md",
+      "russian": "docs/research/REPRODUCIBLE_INVARIANTS_CANDIDATES_2026_12_21.ru.md",
+      "selectors": ["[English](./REPRODUCIBLE_INVARIANTS_CANDIDATES_2026_12_21.md) · [Русский](./REPRODUCIBLE_INVARIANTS_CANDIDATES_2026_12_21.ru.md)"],
+      "shared_literals": ["RESEARCH_CANDIDATE · PROVISIONAL · NON_CANONICAL · DOCS_ONLY", "RI-01", "RI-10", "RI-11", "RI-20"],
+      "english_literals": ["Principles 1-10", "Principles 11-20"],
+      "russian_literals": ["Принципы 1-10", "Принципы 11-20"],
+      "compare_heading_levels": true,
+      "require_single_h1": true
     }
   ]
 }
